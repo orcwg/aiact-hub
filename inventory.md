@@ -10,14 +10,14 @@ This is a draft document and may be updated, replaced or obsoleted at any time. 
 
 ## Table of Content
 
-* [1. AI literacy] [Section 1]
+* [1. AI literacy][Section 1]
   * [1.1 Definitions][Section 1.1]
   * [1.2 Literacy measures and obligations][Section 1.2]
-* [2. Open source exemptions] [Section 2]
-* [3. CRA overlaps] [Section 3]
-* [4. High Impact and Systemic Risk obligations] [Section 4]
-* [5. Transparency obligations] [Section 5]
-* [6. GPAI models obligations] [Section 6]
+* [2. Open source exemptions][Section 2]
+* [3. CRA overlaps][Section 3]
+* [4. High Impact and Systemic Risk obligations][Section 4]
+* [5. Transparency obligations][Section 5]
+* [6. GPAI models obligations][Section 6]
 
 ## 1. AI literacy
 
