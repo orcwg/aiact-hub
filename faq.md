@@ -1,4 +1,4 @@
-# CRA FAQ
+# AI Act FAQ
 
 ## About this document
 
